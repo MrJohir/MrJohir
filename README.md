@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://res.cloudinary.com/dkuyfevtc/image/upload/f_auto,q_auto,w_500/v1797190085/Profile_l2lqzf.png" width="180" alt="Md. Johirul Islam" />
-
 # 👋 Hi, I'm Md. Johirul Islam
 
 ### Flutter Developer | Mobile Application Specialist
@@ -126,24 +124,6 @@ Food ordering app with Olo Ordering and Auth, customizable baskets, Apple Pay, g
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_Details-2563EB?style=flat-square&logo=google-chrome&logoColor=white)](https://devjohir.netlify.app)
 
-### 🛒 Reparo
-
-Subscription-based service marketplace with booking, role-based dashboards, Stripe payments, Google Maps GPS tracking, AI chat, and push notifications.
-
-**Stack:** Flutter · Dart · GetX · Stripe · Google Maps · Firebase
-
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.gentleman.app)
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/reparo/id6756050921)
-
-### 🏥 Med Connect
-
-Multi-role healthcare app for doctors, nurses, clinics, and patients with appointments, real-time messaging, and Agora video/audio consultations.
-
-**Stack:** Flutter · Dart · GetX · Firebase · Agora · WebSocket
-
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.medconnect.ge.app)
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/med-connect/id6762121040)
-
 ### 🕌 Deep Quran
 
 Production-ready Quran app with reading, audio recitation, bookmarks, search, Tafsir, gamification, Firebase, and subscription payments.
@@ -169,6 +149,15 @@ Global eSIM travel marketplace with country/region plans, QR/SM-DP+ installation
 
 [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.adevs.xsim)
 
+### 🏥 Med Connect
+
+Multi-role healthcare app for doctors, nurses, clinics, and patients with appointments, real-time messaging, and Agora video/audio consultations.
+
+**Stack:** Flutter · Dart · GetX · Firebase · Agora · WebSocket
+
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.medconnect.ge.app)
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/med-connect/id6762121040)
+
 ### 🤖 Go Get A Genie
 
 AI-driven project and task manager for planning, automation, real-time collaboration, and multi-language workflows.
@@ -177,13 +166,22 @@ AI-driven project and task manager for planning, automation, real-time collabora
 
 [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.gogetagenie.app)
 
-### 🧠 BrainGuard
+### 🛒 Reparo
 
-Privacy-focused wellness and addiction recovery app with AI coaching, habit analytics, journaling, meditation, and Stripe subscriptions.
+Subscription-based service marketplace with booking, role-based dashboards, Stripe payments, Google Maps GPS tracking, AI chat, and push notifications.
 
-**Stack:** Flutter · Dart · GetX · WebSockets · Stripe · Biometric
+**Stack:** Flutter · Dart · GetX · Stripe · Google Maps · Firebase
 
-[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=flat-square&logo=github)](https://github.com/MrJohir/BrainGuard)
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.gentleman.app)
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/reparo/id6756050921)
+
+### 🛍️ TradeBridge
+
+Dual-role e-commerce platform with buyer and seller workflows, checkout, order tracking, inventory, subscriptions, and analytics.
+
+**Stack:** Flutter · Dart · GetX · REST API · Firebase · JWT
+
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=flat-square&logo=github)](https://github.com/MrJohir/Trade_Bridge)
 
 ### 🧾 Medix
 
@@ -193,13 +191,13 @@ Medical management system for clinical documentation, SOP governance, emergency 
 
 [![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=flat-square&logo=github)](https://github.com/MrJohir/Medix)
 
-### 🛍️ TradeBridge
+### 🧠 BrainGuard
 
-Dual-role e-commerce platform with buyer and seller workflows, checkout, order tracking, inventory, subscriptions, and analytics.
+Privacy-focused wellness and addiction recovery app with AI coaching, habit analytics, journaling, meditation, and Stripe subscriptions.
 
-**Stack:** Flutter · Dart · GetX · REST API · Firebase · JWT
+**Stack:** Flutter · Dart · GetX · WebSockets · Stripe · Biometric
 
-[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=flat-square&logo=github)](https://github.com/MrJohir/Trade_Bridge)
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=flat-square&logo=github)](https://github.com/MrJohir/BrainGuard)
 
 <div align="center">
 
